@@ -5,8 +5,7 @@
 **Audience:** Engineers, analysts, quiet high-performers · Easy · Medium interest · Low competition
 **Runtime:** 2:45 — 11 beats × 15 seconds · ~415 spoken words (~150 wpm)
 **Character:** Maya, analyst (illustrative scenario, not a verified testimonial)
-**CTA:** Link in bio / video description — spoken in final beat, repeated in description + pinned comment.
-**Product link:** `[PRODUCT LINK — add before publishing]`
+**CTA:** Link in bio / video description — spoken in final beat, repeated in description + pinned comment. No direct product link added, per user request.
 
 > How the product helped Maya reach the final position (causal chain):
 > Product → one clear sentence → three project stories → LinkedIn profile +
@@ -124,5 +123,5 @@ One sentence. Three stories. One monthly lesson. That's the whole system.
   Pause briefly after the wound line (0:15) and the twist (2:00).
 - Maya is an illustrative scenario, not a verified testimonial — keep
   this note in the description, out of the spoken hook.
-- Replace `[PRODUCT LINK]` in the description/pinned comment before publishing.
+- No direct product link added, per user request — CTA stays as "link in bio / video description" only.
 - Supersedes V1 (2:00, no CTA) and V2 (2:00 + CTA). See `Repo-catalogue.md` §3.3.

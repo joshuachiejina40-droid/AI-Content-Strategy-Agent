@@ -255,27 +255,53 @@ document.addEventListener('DOMContentLoaded', () => {
                         <p>Product → one clear sentence → three project stories → LinkedIn + team meeting + one monthly lesson → 12 likes (one was the department head) → invitation → known before entering the room → second leadership role.</p>
                         <p><em>Maya is an illustrative scenario, not a verified testimonial. Full production pack (caption, pinned comment, hook variants) in <code>scripts/personal-branding-invisible-expert-2m45.md</code>.</em></p>
                     </div>
+                    <div class="view-header" style="margin-top:32px;">
+                        <h2>🎬 The Engineer Customers Remember — 2:45 (V4)</h2>
+                        <button class="btn btn-primary" id="copy-script-btn-2">Copy Full Script</button>
+                    </div>
+                    <p class="subtitle">Same length &amp; structure as Maya · 11 beats × 15s = 2:45 · 413 words · Daniel, engineer · Customer Value and Satisfaction</p>
+                    <div class="script-beats" id="script-beats-2">
+                        <div class="script-beat glass"><span class="beat-time">[0:00–0:15] Hook</span><p>For six years, Daniel was the engineer everyone called when a customer was about to walk away. He could find the problem in ten minutes. So why did they hire someone else to lead the team?</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[0:15–0:30] Wound line</span><p>He asked his manager what he could have done differently. His manager hesitated, then said, "We just don't know what you do." Daniel stared at him. He had cut onboarding time in half. Fixed the complaints. Raised customer satisfaction.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[0:30–0:45] Invisible ritual</span><p>That night he opened his laptop and scrolled through hundreds of shipped tickets. Hundreds of customers helped. But almost nothing showed who helped them, or why the work mattered. Every time, he shipped the fix and moved on.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[0:45–1:00] False rule</span><p>Daniel believed good engineering spoke for itself. But good engineering doesn't introduce you in a meeting you weren't invited to. And when opportunities came up, decision-makers remembered the voices they'd heard, not the value they'd never seen.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[1:00–1:15] Viral myth rejected</span><p>He thought about posting online. But every video told him to post every day, follow trends, and fight for attention. Daniel was an engineer. He liked solving problems, not performing for strangers. So he closed the app.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[1:15–1:30] Product turning point</span><p>A few days later, he found Personal Branding for the Invisible Expert. It offered a different approach: start with the work you already do, explain it clearly, and share it with the people it can actually help.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[1:30–1:45] Method — Customer Value</span><p>Daniel started with one sentence: "I help customers get value faster, and feel supported doing it." Then he chose three projects and wrote down the problem, what he did, and what changed. For the first time, he could see a pattern.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[1:45–2:00] First action</span><p>He wasn't just shipping tickets. He was helping customers succeed. He added one project story to his LinkedIn profile, shared another at his team meeting, and once a month, posted one useful lesson about customer value.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[2:00–2:15] Twist — 12 likes</span><p>His first post got twelve likes. Daniel almost deleted it. But one of those twelve people sent it to a product head struggling with the same customer problem. Two weeks later, she invited Daniel to help her team.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[2:15–2:30] Payoff</span><p>He explained his approach, listened to their questions, and helped them find a solution. Afterward, the product head mentioned his work to her colleagues. For once, people were talking about Daniel's expertise before he entered the room.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[2:30–2:45] Final image + CTA</span><p>Six months later, another leadership role opened. This time, people knew his name — and the value he brought. If you're a great engineer but feel invisible, get Personal Branding for the Invisible Expert. Link in bio.</p></div>
+                    </div>
+                    <div class="script-notes glass">
+                        <h3>How the product got him there</h3>
+                        <p>Product → one clear sentence about customer value → three project stories → LinkedIn + team meeting + one monthly lesson about customer value → 12 likes (one was a product head) → invitation → known before entering the room → second leadership role.</p>
+                        <p><em>Daniel is an illustrative scenario, not a verified testimonial. Full production pack in <code>scripts/engineer-customer-value-satisfaction-2m45.md</code>.</em></p>
+                    </div>
                 `;
                 break;
         }
         viewContainer.appendChild(section);
 
         if (viewId === 'scripts') {
-            const copyBtn = document.getElementById('copy-script-btn');
-            if (copyBtn) {
-                copyBtn.addEventListener('click', async () => {
-                    const beats = Array.from(document.querySelectorAll('#script-beats .script-beat'))
+            const bindCopy = (btnId, beatsId, title) => {
+                const btn = document.getElementById(btnId);
+                if (!btn) return;
+                btn.addEventListener('click', async () => {
+                    const beats = Array.from(document.querySelectorAll('#' + beatsId + ' .script-beat'))
                         .map(el => el.textContent.trim().replace(/\s+/g, ' ')).join('\n\n');
-                    const full = 'Script: The Invisible Expert — 2:45 (Personal Branding for the Invisible Expert)\n\n' + beats + '\n\nCTA: Link in bio / video description.';
+                    const full = title + '\n\n' + beats + '\n\nCTA: Link in bio / video description.';
                     try {
                         await navigator.clipboard.writeText(full);
-                        copyBtn.textContent = 'Copied ✓';
-                        setTimeout(() => { copyBtn.textContent = 'Copy Full Script'; }, 2000);
+                        btn.textContent = 'Copied ✓';
+                        setTimeout(() => { btn.textContent = 'Copy Full Script'; }, 2000);
                     } catch (err) {
-                        copyBtn.textContent = 'Copy failed — select text manually';
+                        btn.textContent = 'Copy failed — select text manually';
                     }
                 });
-            }
+            };
+            bindCopy('copy-script-btn', 'script-beats', 'Script: The Invisible Expert — 2:45 (Personal Branding for the Invisible Expert)');
+            bindCopy('copy-script-btn-2', 'script-beats-2', 'Script: The Engineer Customers Remember — 2:45 (Personal Branding for the Invisible Expert)');
         }
     }
 
@@ -407,6 +433,25 @@ H2: Why Transition to a Zero-Waste Kitchen?
 H2: 1. Composting Made Simple
 H2: 2. Bulk Buying Strategies
 CONCLUSION: Call to action for newsletter signups.`;
+        }
+
+        if (lowerInput.includes('daniel') || lowerInput.includes('engineer') || lowerInput.includes('customer value') || lowerInput.includes('customer satisfaction')) {
+            return `${personaPrefix}Video Script — The Engineer Customers Remember (2:45, 11 beats × 15s, 413 words):
+Product: Personal Branding for the Invisible Expert — for engineers specialising in Customer Value and Satisfaction. CTA: link in bio / video description.
+
+[0:00] For six years, Daniel was the engineer everyone called when a customer was about to walk away. He could find the problem in ten minutes. So why did they hire someone else?
+[0:15] "We just don't know what you do." He had cut onboarding time in half. Fixed the complaints. Raised customer satisfaction.
+[0:30] Hundreds of shipped tickets. Almost nothing showed who helped the customers. Every time, he shipped the fix and moved on.
+[0:45] Good engineering doesn't introduce you in a meeting you weren't invited to.
+[1:00] He rejected the viral-posting path — he liked solving problems, not performing for strangers.
+[1:15] He found Personal Branding for the Invisible Expert: start with the work you already do, explain it clearly, share it with people it can help.
+[1:30] One sentence: "I help customers get value faster, and feel supported doing it." Three projects: problem → what he did → what changed.
+[1:45] LinkedIn profile + team meeting + one useful lesson about customer value a month.
+[2:00] Twelve likes. One of them was a product head. Two weeks later, she invited him to help her team.
+[2:15] People were talking about his expertise before he entered the room.
+[2:30] Six months later, another leadership role opened — this time his name was known. Get Personal Branding for the Invisible Expert. Link in bio.
+
+Full production pack is in scripts/engineer-customer-value-satisfaction-2m45.md and the Video Scripts view. Daniel is an illustrative scenario, not a verified testimonial.`;
         }
 
         if (lowerInput.includes('script') || lowerInput.includes('invisible expert') || lowerInput.includes('personal branding') || lowerInput.includes('maya') || lowerInput.includes('video')) {
