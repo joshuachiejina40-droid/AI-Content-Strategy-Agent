@@ -726,3 +726,51 @@ h3,
 ::-webkit-scrollbar-thumb:hover {
     background: var(--text-dim);
 }
+/* Video Scripts view */
+.view-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+}
+.script-product {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+.script-product p {
+    color: var(--text-secondary);
+    margin-top: 8px;
+}
+.script-beats {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+.script-beat {
+    padding: 16px 20px;
+}
+.script-beat p {
+    line-height: 1.6;
+    color: var(--text-primary);
+}
+.beat-time {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+.script-notes {
+    line-height: 1.6;
+}
+.script-notes p {
+    color: var(--text-secondary);
+    margin-top: 8px;
+}
+.script-notes code {
+    color: var(--accent);
+    font-size: 0.85em;
+}

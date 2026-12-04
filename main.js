@@ -225,8 +225,58 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div>
                 `;
                 break;
+            case 'scripts':
+                section.innerHTML = `
+                    <div class="view-header">
+                        <h2>🎬 Video Scripts</h2>
+                        <button class="btn btn-primary" id="copy-script-btn">Copy Full Script</button>
+                    </div>
+                    <p class="subtitle">Viral storytelling format · 11 beats × 15s = 2:45 · ~415 words · Product: Personal Branding for the Invisible Expert</p>
+                    <div class="script-product glass">
+                        <strong>P-001 — Personal Branding for the Invisible Expert</strong>
+                        <p>Strategies for subject matter experts to build a brand without viral social media tactics. For engineers, analysts &amp; quiet high-performers. Easy · Medium interest · Low competition.</p>
+                        <p><strong>CTA:</strong> Link in bio / video description (spoken in final beat).</p>
+                    </div>
+                    <div class="script-beats" id="script-beats">
+                        <div class="script-beat glass"><span class="beat-time">[0:00–0:15] Hook</span><p>For five years, Maya was the person everyone called when a project was falling apart. She could find the problem in ten minutes. So why did they hire someone else to lead the team?</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[0:15–0:30] Wound line</span><p>She asked her manager what she could have done differently. He hesitated, then said, "We just don't know what you do." She stared at him. She had fixed the reporting system. Trained three analysts. Saved the team weeks of work.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[0:30–0:45] Invisible ritual</span><p>That night she opened her laptop and scrolled through hundreds of closed tickets. Hundreds of problems solved. But almost nothing showed who solved them, or why the work mattered. Every time, she closed the ticket and moved on.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[0:45–1:00] False rule</span><p>Maya believed good work spoke for itself. But good work doesn't introduce you in a meeting you weren't invited to. And when opportunities came up, decision-makers remembered the voices they'd already heard, not the work they'd never seen.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[1:00–1:15] Viral myth rejected</span><p>She thought about posting online. But every video told her to post every day, follow trends, and fight for attention. Maya was an analyst. She liked solving problems, not performing for strangers. So she closed the app.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[1:15–1:30] Product turning point</span><p>A few days later, she found Personal Branding for the Invisible Expert. It offered a different approach: start with the work you already do, explain it clearly, and share it with the people it can actually help.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[1:30–1:45] Method</span><p>Maya started with one sentence: "I help teams turn messy data into decisions they can trust." Then she chose three projects and wrote down the problem, what she did, and what changed. For the first time, she could see a pattern.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[1:45–2:00] First action</span><p>She wasn't just closing tickets. She was helping people make better decisions. She added one project story to her LinkedIn profile, shared another at her team meeting, and once a month, posted one useful lesson from her work.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[2:00–2:15] Twist — 12 likes</span><p>Her first post got twelve likes. Maya almost deleted it. But one of those twelve people sent it to a department head struggling with the same problem. Two weeks later, he invited Maya to help his team.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[2:15–2:30] Payoff</span><p>She explained her approach, listened to their questions, and helped them find a solution. Afterward, the department head mentioned her work to his colleagues. For once, people were talking about Maya's expertise before she entered the room.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[2:30–2:45] Final image + CTA</span><p>Six months later, another leadership role opened. This time, people knew her name — and the value she brought. If you're great at what you do but feel invisible, get Personal Branding for the Invisible Expert. Link in bio.</p></div>
+                    </div>
+                    <div class="script-notes glass">
+                        <h3>How the product got her there</h3>
+                        <p>Product → one clear sentence → three project stories → LinkedIn + team meeting + one monthly lesson → 12 likes (one was the department head) → invitation → known before entering the room → second leadership role.</p>
+                        <p><em>Maya is an illustrative scenario, not a verified testimonial. Full production pack (caption, pinned comment, hook variants) in <code>scripts/personal-branding-invisible-expert-2m45.md</code>.</em></p>
+                    </div>
+                `;
+                break;
         }
         viewContainer.appendChild(section);
+
+        if (viewId === 'scripts') {
+            const copyBtn = document.getElementById('copy-script-btn');
+            if (copyBtn) {
+                copyBtn.addEventListener('click', async () => {
+                    const beats = Array.from(document.querySelectorAll('#script-beats .script-beat'))
+                        .map(el => el.textContent.trim().replace(/\s+/g, ' ')).join('\n\n');
+                    const full = 'Script: The Invisible Expert — 2:45 (Personal Branding for the Invisible Expert)\n\n' + beats + '\n\nCTA: Link in bio / video description.';
+                    try {
+                        await navigator.clipboard.writeText(full);
+                        copyBtn.textContent = 'Copied ✓';
+                        setTimeout(() => { copyBtn.textContent = 'Copy Full Script'; }, 2000);
+                    } catch (err) {
+                        copyBtn.textContent = 'Copy failed — select text manually';
+                    }
+                });
+            }
+        }
     }
 
     // Initialize with dashboard
@@ -359,8 +409,27 @@ H2: 2. Bulk Buying Strategies
 CONCLUSION: Call to action for newsletter signups.`;
         }
 
+        if (lowerInput.includes('script') || lowerInput.includes('invisible expert') || lowerInput.includes('personal branding') || lowerInput.includes('maya') || lowerInput.includes('video')) {
+            return `${personaPrefix}Video Script — The Invisible Expert (2:45, 11 beats × 15s):
+Product: Personal Branding for the Invisible Expert — for engineers, analysts & quiet high-performers. CTA: link in bio / video description.
+
+[0:00] For five years, Maya was the person everyone called when a project was falling apart. She could find the problem in ten minutes. So why did they hire someone else?
+[0:15] "We just don't know what you do." She had fixed the reporting system. Trained three analysts. Saved the team weeks of work.
+[0:30] Hundreds of closed tickets. Almost nothing showed who solved them. Every time, she closed the ticket and moved on.
+[0:45] Good work doesn't introduce you in a meeting you weren't invited to.
+[1:00] She rejected the viral-posting path — she liked solving problems, not performing for strangers.
+[1:15] She found Personal Branding for the Invisible Expert: start with the work you already do, explain it clearly, share it with people it can help.
+[1:30] One sentence: "I help teams turn messy data into decisions they can trust." Three projects: problem → what she did → what changed.
+[1:45] LinkedIn profile + team meeting + one useful lesson a month.
+[2:00] Twelve likes. One of them was a department head. Two weeks later, he invited her to help his team.
+[2:15] People were talking about her expertise before she entered the room.
+[2:30] Six months later, another leadership role opened — this time her name was known. Get Personal Branding for the Invisible Expert. Link in bio.
+
+Full production pack (caption, pinned comment, hook variants) is in scripts/personal-branding-invisible-expert-2m45.md and the Video Scripts view. Maya is an illustrative scenario, not a verified testimonial.`;
+        }
+
         if (lowerInput.includes('hello') || lowerInput.includes('hi')) {
-            return `Hello! I'm your AI Content Strategy Agent, currently operating in ${currentPersona} mode. I can help you with Keyword Research, Content Calendars, and SEO Outlines. What niche are we tackling today?`;
+            return `Hello! I'm your AI Content Strategy Agent, currently operating in ${currentPersona} mode. I can help you with Keyword Research, Content Calendars, SEO Outlines, and Video Scripts (try asking for "script" or "invisible expert"). What niche are we tackling today?`;
         }
 
         return `${personaPrefix}Analyzing query... I've processed your request. Based on my strategy logic, focusing on topical authority through semantic clusters would be the best next step. Should I generate a keyword report or an SEO outline for you?`;
