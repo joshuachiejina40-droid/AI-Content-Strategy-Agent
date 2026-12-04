@@ -69,7 +69,13 @@ Six months later, another leadership role opened. This time, people knew his nam
 | 10 | Beat-4 line paid off: known *before* entering the room |
 | 11 | Final image (second chance, name known) + single spoken CTA |
 
-## On-screen text (suggested)
+## 3-layer opening spec — first 2 seconds (`vyralcontent/content-skills`)
+
+- **Visual layer (0:00):** Tight close-up of a laptop screen scrolling past closed customer escalation tickets while a Slack banner pops up: *"Congrats to Alex — our new Engineering Lead!"* (paused-player legible, mid-action conflict, zero throat-clearing).
+- **Verbal layer (0:00):** *"For six years, Daniel was the engineer everyone called when a customer was about to walk away."*
+- **Burned-in text layer (0:00):** **"The engineer customers trusted… got passed over."** (high-contrast caption centered in safe zone for ~85% muted feed starts).
+
+## On-screen text (burned-in beats)
 
 - 0:00 — "The engineer customers trusted… got passed over."
 - 0:15 — "'We just don't know what you do.'"
@@ -78,39 +84,51 @@ Six months later, another leadership role opened. This time, people knew his nam
 - 1:30 — "One sentence. Three stories. One monthly lesson."
 - 2:00 — "12 likes. One of them changed everything."
 - 2:15 — "Known before he entered the room."
-- 2:30 — "Link in bio 👆"
+- 2:30 — "Link in bio / video description"
 
-## Caption / description (copy-paste)
+## Caption / description (SEO-indexed, <125-char fold, `avoid-ai-writing` pass)
 
 ```
-He was the engineer everyone called when a customer was about to walk away.
-Then they hired someone else.
+He saved every customer about to walk away. Then someone else got the lead role.
 
 "We just don't know what you do."
 
-Daniel's story is about building a personal brand WITHOUT viral tactics —
-for engineers whose real expertise is Customer Value and Satisfaction, but
-who are invisible to the people who decide.
+Daniel's story is about personal branding for engineers who specialize in
+customer value and satisfaction, without viral social media tactics.
 
-The method: one clear sentence, three project stories, one useful lesson
-a month. No daily posting. No trend-chasing.
+Most quiet high-performers ship the fix and move on. The problem isn't
+skill. Decision-makers remember the voices they've heard, not the work
+they never saw.
 
-👉 Get Personal Branding for the Invisible Expert — link in bio.
+The 3-part system from Personal Branding for the Invisible Expert:
+1. One sentence stating how your engineering creates customer value.
+2. Three project stories (the problem, what you did, what changed).
+3. One useful lesson a month shared where decision-makers actually read.
+
+No daily posting. No chasing trends.
+
+Get Personal Branding for the Invisible Expert via the link in bio or
+video description.
+
+(Note: Daniel's story is an illustrative scenario, not a verified testimonial.)
 ```
 
-## Pinned comment
+## Pinned comment (single ask, zero engagement bait)
 
 ```
-If you're a great engineer but feel invisible, start here:
-Personal Branding for the Invisible Expert — link in bio 👆
-One sentence. Three stories. One monthly lesson. That's the whole system.
+If you're an engineer doing high-impact customer work that stays invisible:
+Personal Branding for the Invisible Expert (link in bio / video description).
+One sentence. Three project stories. One lesson a month.
 ```
 
-## Hook variants (A/B test the first 15 seconds)
+## Hook variants — 6 archetypes (`vyralcontent` + `instagram-skills` IG1–IG9)
 
-1. "For six years, Daniel was the engineer everyone called when a customer was about to walk away. So why did they hire someone else?"
-2. "'We just don't know what you do.' That sentence cost Daniel the promotion — even though he was the one saving the customers."
-3. "He cut onboarding time in half, fixed the complaints, and raised satisfaction. Then they promoted someone else."
+1. **Paradox Cold-Open (default):** "For six years, Daniel was the engineer everyone called when a customer was about to walk away. So why did they hire someone else to lead the team?"
+2. **Wound-Quote Hook (`IG4` confession):** "'We just don't know what you do.' That one sentence cost Daniel the promotion, even though he was the engineer saving their biggest customers."
+3. **Number-First Result (`IG1` saves):** "Cut onboarding time by 50%. Raised customer satisfaction. Shipped hundreds of fixes. And still got passed over for engineering lead."
+4. **Contrarian Truth (`IG2` sends):** "Good engineering does not speak for itself. At least not in the promotion meeting you weren't invited to."
+5. **Relatable Cold-Open (`IG3` IC pain):** "Every team has one quiet engineer who rescues angry customers in ten minutes and gets forgotten when leadership roles open."
+6. **Pattern-Interrupt Twist (`IG9` Reel):** "Twelve likes on a LinkedIn post did more for this engineer's career than six years of silently closing tickets. Here's why."
 
 ## Thumbnail / cover text
 
@@ -121,6 +139,7 @@ One sentence. Three stories. One monthly lesson. That's the whole system.
 ## Production notes
 
 - Same length and structure as V3 (Maya, analyst): 11 beats × 15s, 413 vs 416 words. Record against the timestamps; brisk conversational pace (~150 wpm). Pause briefly after the wound line (0:15) and the twist (2:00).
+- Audited against all 5 reference repos in `repo-archive.md`: `vyralcontent/content-skills` (3-layer hook, saves/sends focus, zero engagement bait), `ericosiu/ai-marketing-skills` (topic/conversion alignment), `sergebulaev/instagram-skills` (<125-char fold, IG1–IG9 hook archetypes, em-dash cap), `conorbronsdon/avoid-ai-writing` (plain verbs, concrete numbers, zero AI slop), and `joeseesun/qiaomu-anything-to-notebooklm` (research workflow catalogued in `Repo-catalogue.md` §3.4).
 - Daniel is an illustrative scenario, not a verified testimonial — keep this note in the description, out of the spoken hook.
 - No direct product link added, per user request — CTA stays as "link in bio / video description" only.
-- Companion to V3: `personal-branding-invisible-expert-2m45.md`. See `Repo-catalogue.md` §3.3.
+- Companion to V3: `personal-branding-invisible-expert-2m45.md`. See `Repo-catalogue.md` §3.3–3.4.

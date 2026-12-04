@@ -117,3 +117,53 @@ For a 2:00 script, merge beats 3–4 and 9–10 (8 beats).
 - [ ] Final beat = payoff image + single CTA.
 - [ ] Word count matches runtime (see §3).
 - [ ] Caption, description CTA, pinned comment, and thumbnail text written.
+- [ ] Final copy pass against `repo-archive.md` references — especially
+      avoid-ai-writing (plain, specific, human voice) and Instagram
+      packaging (on-screen text, pinned comment, hook variants).
+
+## 8. External reference rules (`repo-archive.md`, from `main`)
+
+`repo-archive.md` (commit `e8db3e2`) catalogues 5 GitHub skill repos.
+We inspected each repo and distilled the non-negotiable rules to pair
+with our 11-beat story engine:
+
+1. **Three-Layer Hook (`vyralcontent/content-skills` → `viral-hooks`)**
+   Every opening 1–2 seconds runs three aligned layers simultaneously:
+   - **Visual layer:** start mid-conflict or on a concrete artifact (e.g.
+     an overflowing ticket queue / promotion announcement), never a static
+     face clearing its throat.
+   - **Verbal layer:** one concrete paradox or stake, no preamble.
+   - **Burned-in text layer:** ~85% of feed views start muted — burn
+     captions in so the silent frame still hooks.
+2. **Saves & Sends Over Likes (`vyralcontent/content-skills` + `sergebulaev/instagram-skills`)**
+   - Beats 7–8 (the copyable 3-step method) earn **saves** ("I'll use this").
+   - Beat 4 & Beat 10 quotable lines earn **sends** ("my engineer friend
+     needs to see this" — Sends Per Reach is the top spread signal).
+   - **Zero engagement bait:** never write "comment YES for the link",
+     "tag a friend", or "like for part 2" — platforms penalize bait.
+   - **One ask per video:** keep the single CTA ("link in bio / video
+     description").
+3. **Caption = Search SEO + 125-Char Fold (`vyralcontent/content-skills` + `sergebulaev/instagram-skills`)**
+   - The first ~125 characters must land before Instagram/TikTok's "more"
+     cutoff (`IG1–IG4` cold-open or number-first hook).
+   - Weave natural search terms (*personal branding for engineers*,
+     *customer value and satisfaction*, *quiet high-performers*) into the
+     prose instead of relying on hashtag walls.
+4. **6+ Diverse Hook Variants & Panel Scoring (`vyralcontent/content-skills` + `ericosiu/ai-marketing-skills`)**
+   - "One hook is a guess; 6+ across archetypes is a strategy." Ship hook
+     options spanning paradox, wound-quote, number-first (`IG1`),
+     contrarian (`IG2`), relatable cold-open (`IG3`), and pattern-interrupt
+     (`IG9`).
+   - Score drafts like `content-eval` / `autoresearch`: hook clarity,
+     mid-video retention, causal proof of product, and conversion fit.
+5. **Anti-AI Voice Pass (`conorbronsdon/avoid-ai-writing` + `ericosiu/ai-marketing-skills` `x-longform-post` + `sergebulaev/instagram-skills`)**
+   - Prefer concrete nouns and odd-precision numbers ("six years", "ten
+     minutes", "twelve likes") over abstract claims.
+   - Cap em-dashes at ~1 per 100 words in captions and scripts so copy
+     never reads as machine-stitched.
+   - Preserve source fidelity and include the illustrative-character
+     disclaimer in description/notes.
+6. **Multi-Source Research Ingestion (`joeseesun/qiaomu-anything-to-notebooklm`)**
+   - When new YouTube links, podcast episodes, PDFs, or transcripts are
+     added, route them through NotebookLM-style source synthesis before
+     mapping to the 11-beat template.

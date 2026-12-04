@@ -19,6 +19,7 @@ Last updated: 2026-12-04 · Branch: `arena/685ec4d2-ai-content-strategy-agent`
 | `netlify.toml` | Netlify deploy config — publish `.` , SPA redirect to `/index.html`. |
 | `README.md` | Project overview, architecture, persona docs. |
 | `Repo-catalogue.md` | **This file** — repo + product + script catalogue. |
+| `repo-archive.md` | Content & Writing Reference Catalog — 5 external GitHub repos for content strategy, copywriting, Instagram growth, avoiding AI-sounding writing, and NotebookLM research workflows. Added on `main` (commit `e8db3e2`, 2026-12-04) and brought into this branch. See §3.4. |
 | `STORYTELLING-PLAYBOOK.md` | Distilled viral storytelling formula (from transcript analysis). Reuse for every future script. |
 | `scripts/personal-branding-invisible-expert-2m45.md` | 2:45 product-promo script — "The Invisible Expert" (Maya, analyst). |
 | `scripts/engineer-customer-value-satisfaction-2m45.md` | **Latest 2:45 script** — "The Engineer Customers Remember" (Daniel, engineer · Customer Value and Satisfaction). Same length/structure as Maya. |
@@ -29,13 +30,17 @@ Last updated: 2026-12-04 · Branch: `arena/685ec4d2-ai-content-strategy-agent`
 **Live demo:** https://ai-content-strategy-agent.netlify.app
 
 > Note on referenced files: `transcript.txt`, `transcript (1).txt` …
-> `transcript (4).txt`, `Repo-catalogue.md`, and `repo-archive.md` were
-> referenced in chat but were **not present in this repo checkout**
-> (checked 2026-12-04 — no `repo-archive.md` in repo, branches, or
-> workspace). Their content was analysed from the chat paste and
-> distilled into `STORYTELLING-PLAYBOOK.md`. If you have the original
-> files, drop them into `scripts/source-transcripts/` and they will be
-> catalogued here.
+> `transcript (4).txt` were referenced in chat but are **not present in
+> this repo checkout**. Their content was analysed from the chat paste
+> and distilled into `STORYTELLING-PLAYBOOK.md`. If you have the
+> original files, drop them into `scripts/source-transcripts/` and
+> they will be catalogued here.
+>
+> `repo-archive.md` **was found on `main`** (commit `e8db3e2`
+> "Create content and writing reference catalog", 2026-12-04) after
+> a fresh `git fetch origin` — it had not been in the earlier checkout
+> because this branch was cut from `6b9c3c1`, before that commit.
+> It has now been brought into this branch unchanged. See §3.4.
 
 ---
 
@@ -98,6 +103,20 @@ on request.
 ad break), show the causal chain from product → action → outcome, and
 end on a visual payoff line + bio/description CTA.
 
+### 3.4 External reference catalog (`repo-archive.md`, from `main`)
+
+Content & Writing Reference Catalog — 5 GitHub repos brought in from
+`main` (commit `e8db3e2`) and inspected directly. Use these skills as
+inputs on every future script and production pack.
+
+| Repo | Key skills / modules inside repo | How we apply it in this series |
+|---|---|---|
+| [vyralcontent/content-skills](https://github.com/vyralcontent/content-skills) | `viral-short-form`, `viral-hooks` (`three-layer-hook.md`), `viral-captions-and-ctas`, `viral-instagram-reels` (`sends-playbook.md`), `viral-tiktok-content`, `viral-youtube-shorts`, `viral-short-form-ideas` | **3-layer hook** (visual + verbal + burned-in text in first 1–2s for ~85% muted views); optimize for **saves & sends** over views/likes; **caption = SEO**; **one ask per video**; **no engagement bait** ("comment YES", "like for part 2"); **6+ diverse hook variants** per script. |
+| [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) | `seo-ops`, `content-eval`, `content-ops`, `conversion-ops`, `autoresearch`, `x-longform-post` (24-pattern slop detector), `social-post-carousel`, `podcast-ops` | Topic/keyword validation (Easy / Med interest / Low competition), expert-panel scoring before publish, conversion-focused beat-6→11 causal chain, variant evolution (`autoresearch`), and slop check. |
+| [sergebulaev/instagram-skills](https://github.com/sergebulaev/instagram-skills) | `hook-formulas.md` (`IG1–IG10` 2026 edition), `algorithm-heuristics.md`, `voice-rules.md`, `hashtag-strategy.md` | **<125-char caption hook** before the "more" fold; Reel pattern-interrupt (`IG9`) & teardown (`IG10`) shapes; Sends-Per-Reach + Saves targeting; **cap em-dashes at ~1 per 100 words** so copy doesn't read as AI. |
+| [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | `SKILL.md` (`detect`, `structure`, `voice` modes; word tiers & pattern catalog) | Final audit pass on spoken beats + captions: strip throat-clearing, vague abstractions, and em-dash glue; keep concrete nouns, specific numbers ("six years", "ten minutes", "twelve likes"), and source fidelity. |
+| [joeseesun/qiaomu-anything-to-notebooklm](https://github.com/joeseesun/qiaomu-anything-to-notebooklm) | Multi-source ingestion (YouTube, web, podcasts, PDFs, Office docs, Markdown) → NotebookLM workflows | Research & transcript ingestion pipeline when new raw transcripts, articles, or product docs are added for future scripts. |
+
 ---
 
 ## 4. Storytelling content plan (context for next conversations)
@@ -121,4 +140,5 @@ Every new script in this series follows the same plan:
 **Open items for the user:**
 - [x] Product link: user confirmed — leave as link in bio / video description only, do not add a direct link.
 - [x] Next protagonist: engineer (Daniel) around Customer Value and Satisfaction — done as V4.
-- [ ] Drop original `transcript*.txt` / `repo-archive.md` files into `scripts/source-transcripts/` if available (not found in repo as of 2026-12-04).
+- [x] `repo-archive.md`: found on `main` (commit `e8db3e2`) and brought into this branch — catalogued in §3.4.
+- [ ] Drop original `transcript*.txt` files into `scripts/source-transcripts/` if available (still not in repo as of 2026-12-04).
