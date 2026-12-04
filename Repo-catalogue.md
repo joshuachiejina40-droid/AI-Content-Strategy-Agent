@@ -22,7 +22,7 @@ Last updated: 2026-12-04 · Branch: `arena/685ec4d2-ai-content-strategy-agent`
 | `repo-archive.md` | Content & Writing Reference Catalog — 5 external GitHub repos for content strategy, copywriting, Instagram growth, avoiding AI-sounding writing, and NotebookLM research workflows. Added on `main` (commit `e8db3e2`, 2026-12-04) and brought into this branch. See §3.4. |
 | `STORYTELLING-PLAYBOOK.md` | Distilled viral storytelling formula (from transcript analysis). Reuse for every future script. |
 | `scripts/personal-branding-invisible-expert-2m45.md` | 2:45 product-promo script — "The Invisible Expert" (Maya, analyst). |
-| `scripts/engineer-customer-value-satisfaction-2m45.md` | **Latest 2:45 script** — "The Engineer Customers Remember" (Daniel, engineer · Customer Value and Satisfaction). Same length/structure as Maya. |
+| `scripts/engineer-customer-value-satisfaction-2m45.md` | **Latest 2:45 script (V5)** — "Minor Bug Fixes (The Engineer Customers Remember)" (Daniel, engineer · Customer Value and Satisfaction, 410 words + 5 Angles of Approach). Rewritten from the ground up using `repo-archive.md` skills for full plot/angle diversity from Maya V3. |
 | `scripts/README.md` | How scripts are structured, timed, and delivered. |
 
 **Stack:** Vanilla HTML/CSS/JS (ES6+), zero dependencies, no build step.
@@ -96,7 +96,8 @@ on request.
 | V1 — "The Invisible Expert" (Maya) | 2:00 (8 × 15s) | Superseded — no product mention, no CTA. |
 | V2 — Maya + CTA | 2:00 (8 × 15s) | Superseded — product + bio/description CTA added to final beat. |
 | V3 — Maya, analyst | 2:45 (11 × 15s, 416 words) | Reference script. File: `scripts/personal-branding-invisible-expert-2m45.md`. Product enters at 1:15 as the turning point; beats 1:30–2:30 show exactly how it produced the outcome (invitation, reputation before entry, leadership role); final beat is payoff + CTA. |
-| **V4 — Daniel, engineer · Customer Value and Satisfaction** | **2:45 (11 × 15s, 413 words)** | **Latest script.** File: `scripts/engineer-customer-value-satisfaction-2m45.md`. Same length/structure as V3, new protagonist + niche: engineer whose expertise is helping customers get value faster and feel supported. One sentence: "I help customers get value faster, and feel supported doing it." |
+| V4 — Daniel, engineer (initial draft) | 2:45 (11 × 15s, 413 words) | Superseded — mirrored Maya V3's plot too closely. |
+| **V5 — Daniel, engineer · Customer Value and Satisfaction ("Minor Bug Fixes")** | **2:45 (11 × 15s, 410 words) + 5 Angles** | **Latest script.** File: `scripts/engineer-customer-value-satisfaction-2m45.md`. Ground-up rewrite using `repo-archive.md` (`vyralcontent/content-skills`, `ericosiu/ai-marketing-skills`, `sergebulaev/instagram-skills`, `conorbronsdon/avoid-ai-writing`): original story world (saved 3 renewals, hospital onboarding fix from 4 days → 20 min, buried under *"minor bug fixes"*, 3-line Customer Value note + Friday Slack note + 2 teardowns/mo, 41-view silent-churn post screenshotted by his own VP of Product — *"Daniel already works on the third floor"* — co-leads retention engineering) + **5 distinct Angles of Approach** (Investigator, Contrarian High-CSAT Trap, Day-4 Silent Churn Observation, 90-Day Field Test, Friday Support-Call DM-Send Tribute). |
 
 **All future product-promo scripts must:** match the target runtime in
 15-second beats, keep the product as a mid-story turning point (not an

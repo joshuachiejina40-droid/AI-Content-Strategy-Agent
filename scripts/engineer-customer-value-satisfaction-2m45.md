@@ -1,145 +1,171 @@
-# Script: The Engineer Customers Remember — 2:45 (V4)
+# Script: Minor Bug Fixes (The Engineer Customers Remember) — 2:45 (V5 Rewrite)
 
 **Product:** Personal Branding for the Invisible Expert (P-001)
 *Strategies for subject matter experts to build a brand without viral social media tactics.*
-**Audience:** Engineers — specifically those whose expertise is Customer Value and Satisfaction · Easy · Medium interest · Low competition
-**Runtime:** 2:45 — 11 beats × 15 seconds · 413 spoken words (~150 wpm) — same length as the Maya script (V3, 416 words)
-**Character:** Daniel, engineer specialising in Customer Value and Satisfaction (illustrative scenario, not a verified testimonial)
-**CTA:** Link in bio / video description — spoken in final beat, repeated in description + pinned comment. No direct product link added, per user request.
+**Audience:** Engineers focused on Customer Value and Satisfaction · Easy · Medium interest · Low competition
+**Runtime:** 2:45 (11 beats × 15 seconds · 410 spoken words at ~150 wpm + beat pauses; matches Maya V3's 2:45 runtime with 100% distinct plot, scenes, motif, and twist)
+**Character:** Daniel, product/backend engineer focused on Customer Value and Satisfaction (illustrative scenario, not a verified testimonial)
+**CTA:** Link in bio or video description only (no direct product link, per user instruction)
 
-> How the product helped Daniel reach the final position (causal chain):
-> Product → one clear sentence about customer value → three project stories
-> (problem → what he did → what changed for the customer) → LinkedIn profile +
-> team meeting + one monthly lesson about customer value → twelve likes, one
-> of them a product head → invitation to help her team → his expertise
-> discussed before he entered the room → second leadership role, name already known.
+> **Why V5 replaces V4 (built from `repo-archive.md`):**
+> V4 mirrored Maya's analyst plot beat-for-beat. Applying `ericosiu/ai-marketing-skills` (`content-eval` dedup + founder voice rules), `vyralcontent/content-skills` (`viral-hooks` 6 archetypes, `three-layer-hook`, `viral-short-form-ideas` angle matrix, `sends-playbook`), `sergebulaev/instagram-skills` (`IG1–IG10` + <125-char fold), and `conorbronsdon/avoid-ai-writing` (zero em-dashes, zero *"Not X, it's Y"* patterns, zero staccato fragments, zero rhetorical-question openers), V5 gives Daniel an original Customer Value & Satisfaction story **plus 5 distinct Angles of Approach** below.
 
----
-
-## Spoken script (record against timestamps)
-
-**[0:00–0:15] — Hook: the paradox**
-For six years, Daniel was the engineer everyone called when a customer was about to walk away. He could find the problem in ten minutes. So why did they hire someone else to lead the team?
-
-**[0:15–0:30] — The wound line**
-He asked his manager what he could have done differently. His manager hesitated, then said, "We just don't know what you do." Daniel stared at him. He had cut onboarding time in half. Fixed the complaints. Raised customer satisfaction.
-
-**[0:30–0:45] — The invisible ritual (repeated detail introduced)**
-That night he opened his laptop and scrolled through hundreds of shipped tickets. Hundreds of customers helped. But almost nothing showed who helped them, or why the work mattered. Every time, he shipped the fix and moved on.
-
-**[0:45–1:00] — False rule + quotable line**
-Daniel believed good engineering spoke for itself. But good engineering doesn't introduce you in a meeting you weren't invited to. And when opportunities came up, decision-makers remembered the voices they'd heard, not the value they'd never seen.
-
-**[1:00–1:15] — The viral myth, rejected**
-He thought about posting online. But every video told him to post every day, follow trends, and fight for attention. Daniel was an engineer. He liked solving problems, not performing for strangers. So he closed the app.
-
-**[1:15–1:30] — Turning point: the product enters**
-A few days later, he found Personal Branding for the Invisible Expert. It offered a different approach: start with the work you already do, explain it clearly, and share it with the people it can actually help.
-
-**[1:30–1:45] — Method in story form (Customer Value angle)**
-Daniel started with one sentence: "I help customers get value faster, and feel supported doing it." Then he chose three projects and wrote down the problem, what he did, and what changed. For the first time, he could see a pattern.
-
-**[1:45–2:00] — First action in the world**
-He wasn't just shipping tickets. He was helping customers succeed. He added one project story to his LinkedIn profile, shared another at his team meeting, and once a month, posted one useful lesson about customer value.
-
-**[2:00–2:15] — Twist: twelve likes**
-His first post got twelve likes. Daniel almost deleted it. But one of those twelve people sent it to a product head struggling with the same customer problem. Two weeks later, she invited Daniel to help her team.
-
-**[2:15–2:30] — Payoff of the beat-4 line**
-He explained his approach, listened to their questions, and helped them find a solution. Afterward, the product head mentioned his work to her colleagues. For once, people were talking about Daniel's expertise before he entered the room.
-
-**[2:30–2:45] — Final image + CTA**
-Six months later, another leadership role opened. This time, people knew his name — and the value he brought. If you're a great engineer but feel invisible, get Personal Branding for the Invisible Expert. Link in bio.
+> **Causal chain (how the product gets Daniel to the final point):**
+> Product (*Personal Branding for the Invisible Expert*) → stops hiding customer rescues under *"minor bug fixes"* → writes a 3-line Customer Value note per release (where users got stuck, what he changed, how satisfaction improved) → updates LinkedIn headline + posts a 5-sentence Friday Slack note + shares two short teardowns a month → non-viral article (41 views) on silent customer churn gets screenshotted by his own VP of Product in a churn meeting → *"Daniel already works on the third floor"* → invited to co-lead retention engineering, customer wins placed on the executive roadmap.
 
 ---
 
-## Why each beat works (attention map)
+## 1. Primary 2:45 Spoken Script — Angle A: "Minor Bug Fixes" (Investigator + Third-Floor Twist)
 
-| Beat | Device |
-|---|---|
-| 1 | Paradox hook + open loop ("why someone else?") — answered at beats 10–11 |
-| 2 | Wound line, quoted verbatim; Customer Value proof in ordinary details (onboarding, complaints, satisfaction) |
-| 3 | Ordinary details (shipped tickets) + repeated ritual: *shipping the fix and moving on* |
-| 4 | False rule stated, then broken; quotable line for captions/thumbnail |
-| 5 | Rejects the viral-tactics path the audience already distrusts — builds trust |
-| 6 | Product as turning point, framed as relief, not a pitch |
-| 7 | Method made concrete and copyable; one sentence now names Customer Value explicitly |
-| 8 | Low-effort system — "I could do that" moment; ritual returns, changed |
-| 9 | Twist: twelve likes reframe from failure to the right twelve |
-| 10 | Beat-4 line paid off: known *before* entering the room |
-| 11 | Final image (second chance, name known) + single spoken CTA |
+**[0:00–0:15] — Beat 1: Declarative paradox hook**
+Daniel's code kept their three biggest customers from canceling last quarter, yet nobody on the executive floor knew his name. When leadership formed a new Customer Experience task force, another engineer got the seat at the table.
 
-## 3-layer opening spec — first 2 seconds (`vyralcontent/content-skills`)
+**[0:15–0:30] — Beat 2: Concrete Customer Value proof**
+Daniel read that email twice. A month earlier, he had joined a Friday support call with an exhausted hospital buyer, traced a broken onboarding screen to one bad timeout, and cut setup from four days to twenty minutes.
 
-- **Visual layer (0:00):** Tight close-up of a laptop screen scrolling past closed customer escalation tickets while a Slack banner pops up: *"Congrats to Alex — our new Engineering Lead!"* (paused-player legible, mid-action conflict, zero throat-clearing).
-- **Verbal layer (0:00):** *"For six years, Daniel was the engineer everyone called when a customer was about to walk away."*
-- **Burned-in text layer (0:00):** **"The engineer customers trusted… got passed over."** (high-contrast caption centered in safe zone for ~85% muted feed starts).
+**[0:30–0:45] — Beat 3: Repeated detail introduced ("minor bug fixes")**
+On Monday morning, the sales channel celebrated that hospital renewal with confetti emojis. Daniel's code change sat four links deep at the bottom of Friday's patch notes, grouped under three grey words: minor bug fixes.
 
-## On-screen text (burned-in beats)
+**[0:45–1:00] — Beat 4: False rule broken + send-trigger truth**
+Daniel assumed happy customers were all the proof an engineer needed. Over coffee, his tech lead shared the uncomfortable truth: executives see retention on a dashboard, yet nobody connects a quiet fix to the customer who stayed.
 
-- 0:00 — "The engineer customers trusted… got passed over."
-- 0:15 — "'We just don't know what you do.'"
-- 0:45 — "Good engineering doesn't introduce you in a meeting you weren't invited to."
-- 1:15 — "Personal Branding for the Invisible Expert"
-- 1:30 — "One sentence. Three stories. One monthly lesson."
-- 2:00 — "12 likes. One of them changed everything."
-- 2:15 — "Known before he entered the room."
-- 2:30 — "Link in bio / video description"
+**[1:00–1:15] — Beat 5: Rejecting the loud creator routine**
+That night, Daniel searched how engineers get noticed at work. Every creator pushed daily hot takes, framework wars, and personal-brand selfies. Daniel cared about customer satisfaction and reliable software. Performing for strangers online felt completely wrong.
 
-## Caption / description (SEO-indexed, <125-char fold, `avoid-ai-writing` pass)
+**[1:15–1:30] — Beat 6: Turning point (product enters naturally)**
+Then a former teammate sent him Personal Branding for the Invisible Expert. Instead of chasing viral reach, the guide showed quiet specialists how to turn everyday customer work into clear proof that decision-makers immediately recognize.
+
+**[1:30–1:45] — Beat 7: Copyable Customer Value framework (Save-magnet beat)**
+Using the playbook, Daniel stopped burying his work under minor bug fixes. After every customer-facing release, he wrote three plain lines covering where the user got stuck, what he changed in the code, and how satisfaction improved.
+
+**[1:45–2:00] — Beat 8: Low-effort internal + external rhythm**
+He rewrote his LinkedIn headline around removing customer friction. Every Friday in Slack, he posted five plain sentences linking shipped fixes to saved renewals. Twice a month, he shared one short teardown on how engineering choices lift satisfaction.
+
+**[2:00–2:15] — Beat 9: Non-viral setup into the twist (41 views)**
+None of his posts went viral. His third article, about why frustrated users quit silently before filing a support ticket, got forty-one views. Two weeks later, the VP of Product shared a screenshot of it in a churn meeting.
+
+**[2:15–2:30] — Beat 10: Twist lands ("third floor")**
+She told the room they needed an engineer who understood customer value that deeply. Daniel's tech lead unmuted and smiled: "Check the author line. Daniel already works on the third floor." That afternoon, she asked Daniel to co-lead retention engineering.
+
+**[2:30–2:45] — Beat 11: Motif redeemed + single CTA**
+Today, Daniel's customer wins sit on the executive roadmap instead of hiding under minor bug fixes. If your best engineering work goes unseen, get Personal Branding for the Invisible Expert through the link in bio or video description.
+
+---
+
+## 2. Five Angles of Approach (Diversity Matrix from `repo-archive.md`)
+
+One topic (*Engineer · Customer Value & Satisfaction · Personal Branding for the Invisible Expert*) approached from **5 non-overlapping entry points** (`vyralcontent/viral-short-form-ideas` + `viral-hooks` + `sends-playbook` + `instagram-skills`). Any angle below expands cleanly to the 11-beat 2:45 clock without repeating Angle A.
+
+### Angle A (Primary above) — Narrative Investigator ("Minor Bug Fixes")
+- **Source skill:** `STORYTELLING-PLAYBOOK` + `Kallaway Investigator`
+- **Core tension:** Saved three renewals, buried under *"minor bug fixes,"* discovered by his own VP via a 41-view article on silent churn.
+- **Primary metric targeted:** Watch-to-end completion + cold discovery.
+
+### Angle B — Earned Contrarian / Argument Receipt ("Why High CSAT Still Gets Engineers Ignored")
+- **Source skill:** `Kallaway Contrarian` + `Sends Playbook #2 (Receipt for a Running Argument)` + `ericosiu/content-eval`
+- **Primary metric targeted:** Peer-to-peer DM sends + comment debate.
+- **Verbatim [0:00–0:30] opener (2 beats):**
+  > **[0:00–0:15]** Raising customer satisfaction scores can actually stall an engineer's career if nobody knows what your code changed. At Daniel's company, the engineer who rebuilt an internal dashboard got promoted ahead of the engineer who stopped customer churn.
+  > **[0:15–0:30]** The reason was painfully simple. Internal tools had demos every Tuesday, while Daniel's customer-saving fixes vanished silently into production before anyone complained. Prevention leaves zero footprints unless you document what would have broken.
+- **2:45 Spine (Beats 3–11):** Show the "prevention paradox" (smooth renewals look effortless from upstairs) → reject loud self-promotion → bring in *Personal Branding for the Invisible Expert* at 1:15 → introduce the "Before/After Customer Friction Snapshot" (support tickets avoided, time saved, renewal protected) → share snapshots in sprint reviews + monthly LinkedIn notes → Chief Customer Officer cites Daniel's snapshot in board prep → Daniel invited to shape next quarter's product priorities + bio/description CTA.
+
+### Angle C — Diagnostic Observation / Product Teardown ("The Day-4 Silent Churn Mystery")
+- **Source skill:** `Justin Welsh Observation` + `sergebulaev/instagram-skills IG10 (How-I Teardown)`
+- **Primary metric targeted:** Authority + profile visits from product/engineering leaders.
+- **Verbatim [0:00–0:30] opener (2 beats):**
+  > **[0:00–0:15]** Seventy percent of software customers who cancel never open a single support ticket first. Daniel noticed that pattern inside raw session logs at six p.m. on a Thursday, and it changed his entire engineering career.
+  > **[0:15–0:30]** New users were hitting a confusing permission screen on day four, closing the tab, and canceling thirty days later. Daniel fixed the flow in forty lines of code, yet outside his squad, nobody knew why trial conversions jumped.
+- **2:45 Spine (Beats 3–11):** Contrast raw engineering logs vs. executive blind spots → Daniel realizes technical PR descriptions hide customer psychology → discovers *Personal Branding for the Invisible Expert* at 1:15 → learns to package engineering observations into plain-English "Customer Friction Briefs" → posts 3 briefs internally and on LinkedIn → Head of Growth forwards his Day-4 brief to the CEO → Daniel tapped to lead onboarding architecture + bio/description CTA.
+
+### Angle D — 90-Day Field Test / Save-Magnet ("12 Fridays of 3-Line Customer Outcomes")
+- **Source skill:** `Kallaway Experimenter` + `sergebulaev/instagram-skills IG1 & IG8 (Steal-This Framework)`
+- **Primary metric targeted:** Private Saves / Bookmarks (reference utility).
+- **Verbatim [0:00–0:30] opener (2 beats):**
+  > **[0:00–0:15]** An introverted backend engineer ran a ninety-day visibility test without filming a single video or posting daily online. Twelve Fridays later, product leadership asked him to run customer retention engineering.
+  > **[0:15–0:30]** Before the experiment, Daniel spent four years shipping reliability and satisfaction fixes that got summarized as routine maintenance. He hated self-promotion, so he needed a system built strictly on real customer evidence.
+- **2:45 Spine (Beats 3–11):** Show why engineers quit personal branding in week one → introduce *Personal Branding for the Invisible Expert* as the 90-day protocol at 1:15 → walk step-by-step through Week 1 (one-sentence customer value positioning), Weeks 2–6 (the 3-line Friday release translation), Weeks 7–12 (two public lessons from real customer bottlenecks) → tally the exact 90-day scoreboard (2 published notes, 0 viral posts, 3 cross-team invites, 1 retention lead offer) + bio/description CTA.
+
+### Angle E — Named-Persona Favour / High-Send Tribute ("The Engineer on the Friday Support Call")
+- **Source skill:** `vyralcontent Sends Playbook #1 & #5 (Named-Persona Favour + Validation Send)` + `IG3 Relatable Cold-Open`
+- **Primary metric targeted:** Sends Per Reach (3–5× weight of likes on Reels cold distribution).
+- **Verbatim [0:00–0:30] opener (2 beats):**
+  > **[0:00–0:15]** Every software company has one quiet engineer who joins Friday customer calls nobody asked them to join. They spot the broken workflow in ten minutes, calm an angry buyer, and get forgotten when roadmap credit gets handed out.
+  > **[0:15–0:30]** For six years, Daniel was that engineer. Support reps Slack-messaged him first whenever a renewal account threatened to walk, yet upper management treated him like a background utility instead of a technical leader.
+- **2:45 Spine (Beats 3–11):** Validate the exact emotional cost of being "too reliable in the background" → reject fake thought-leader posturing → *Personal Branding for the Invisible Expert* enters at 1:15 as the quiet expert's alternative → turn support-call rescues into documented customer value patterns → customer success director brings Daniel's documented playbook to executive staff → Daniel moves from invisible firefighter to architectural decision-maker + bio/description CTA.
+
+---
+
+## 3. Three-Layer Opening Spec — First 2 Seconds (`vyralcontent/viral-hooks`)
+
+- **Visual layer (0:00):** Split or tight over-the-shoulder shot: green `#sales-wins` confetti Slack message celebrating an enterprise renewal on the left, and a tiny grey release-note line reading `• minor bug fixes` on the right (legible when paused, instant visual contrast, zero fade-in).
+- **Verbal layer (0:00):** *"Daniel's code kept their three biggest customers from canceling last quarter, yet nobody on the executive floor knew his name."*
+- **Burned-in text layer (0:00):** **"Saved 3 major customers. Buried under 'minor bug fixes.'"** (centered safe-zone text for ~85% muted feed autoplay).
+
+## 4. Six Hook Openers Across All 6 Kallaway Archetypes (`hook-archetypes.md`)
+
+1. **Investigator (Primary):** "Daniel's code kept their three biggest customers from canceling last quarter, yet nobody on the executive floor knew his name."
+2. **Contrarian:** "Raising customer satisfaction scores can quietly stall an engineer's career when nobody upstairs knows what your code changed."
+3. **Experimenter:** "An introverted engineer spent twelve Fridays replacing technical patch notes with three-line customer stories, without posting daily online."
+4. **Teacher:** "A quiet backend engineer went from overlooked maintenance coder to retention lead using forty-one views and a three-line release habit."
+5. **Magician (Visual Pointer):** "Look at those three grey words at the bottom of the patch notes. That single habit cost Daniel two years of career growth."
+6. **Fortuneteller:** "The engineers getting promoted next year won't be the loudest voices online; they'll be the ones who connect code changes to customer retention."
+
+## 5. Burned-In On-Screen Text Map (Angle A)
+
+- `0:00` — "Saved 3 major customers. Buried under 'minor bug fixes.'"
+- `0:15` — "Cut customer setup from 4 days to 20 minutes"
+- `0:30` — "Sales got confetti. Engineering got: 'minor bug fixes.'"
+- `0:45` — "Dashboards show retention. They don't show who earned it."
+- `1:15` — "Personal Branding for the Invisible Expert"
+- `1:30` — "3 lines: Customer friction → Code change → Satisfaction result"
+- `2:00` — "41 views. Zero virality. Shared in the VP's churn meeting."
+- `2:15` — "'Check the author line. Daniel works on the third floor.'"
+- `2:30` — "Link in bio / video description"
+
+## 6. Caption / Description (SEO-Indexed, <125-Char Fold, Zero AI Tells)
+
+*First line is 89 characters (lands cleanly before Instagram/TikTok's ~125-char "more" fold). Audited against `conorbronsdon/avoid-ai-writing` and `ericosiu/content-eval/voice-rules.md`: zero em-dashes, zero hashtags, zero engagement bait, concrete search phrases.*
 
 ```
-He saved every customer about to walk away. Then someone else got the lead role.
+His code kept three major customers from canceling, and leadership didn't know his name.
 
-"We just don't know what you do."
+Sales celebrated the hospital renewal with confetti. Daniel's fix sat at the bottom of Friday's patch notes under three grey words: minor bug fixes.
 
-Daniel's story is about personal branding for engineers who specialize in
-customer value and satisfaction, without viral social media tactics.
+Dashboards show customer retention and satisfaction, yet nobody connects a quiet code change to the customer who stayed unless someone translates the work.
 
-Most quiet high-performers ship the fix and move on. The problem isn't
-skill. Decision-makers remember the voices they've heard, not the work
-they never saw.
+Personal Branding for the Invisible Expert gives engineers, analysts, and quiet specialists a practical way to build visibility without daily posting or influencer routines:
 
-The 3-part system from Personal Branding for the Invisible Expert:
-1. One sentence stating how your engineering creates customer value.
-2. Three project stories (the problem, what you did, what changed).
-3. One useful lesson a month shared where decision-makers actually read.
+1. Replace "minor bug fixes" with a 3-line customer value note (where users got stuck, what you engineered, how satisfaction or setup speed improved).
+2. Share a five-sentence Friday outcome note where internal stakeholders read.
+3. Publish two short, useful customer-friction teardowns a month.
 
-No daily posting. No chasing trends.
+Daniel's third post got forty-one views, and one reader turned out to be his own VP of Product.
 
-Get Personal Branding for the Invisible Expert via the link in bio or
-video description.
+Get Personal Branding for the Invisible Expert through the link in bio or video description.
 
 (Note: Daniel's story is an illustrative scenario, not a verified testimonial.)
 ```
 
-## Pinned comment (single ask, zero engagement bait)
+## 7. Pinned Comment (Single Ask, Zero Bait)
 
 ```
-If you're an engineer doing high-impact customer work that stays invisible:
-Personal Branding for the Invisible Expert (link in bio / video description).
-One sentence. Three project stories. One lesson a month.
+For engineers whose customer-saving work keeps getting buried under "minor bug fixes": Personal Branding for the Invisible Expert is available via the link in bio or video description. Three plain lines per release. Zero daily posting.
 ```
 
-## Hook variants — 6 archetypes (`vyralcontent` + `instagram-skills` IG1–IG9)
+## 8. Thumbnail / Cover Text Options
 
-1. **Paradox Cold-Open (default):** "For six years, Daniel was the engineer everyone called when a customer was about to walk away. So why did they hire someone else to lead the team?"
-2. **Wound-Quote Hook (`IG4` confession):** "'We just don't know what you do.' That one sentence cost Daniel the promotion, even though he was the engineer saving their biggest customers."
-3. **Number-First Result (`IG1` saves):** "Cut onboarding time by 50%. Raised customer satisfaction. Shipped hundreds of fixes. And still got passed over for engineering lead."
-4. **Contrarian Truth (`IG2` sends):** "Good engineering does not speak for itself. At least not in the promotion meeting you weren't invited to."
-5. **Relatable Cold-Open (`IG3` IC pain):** "Every team has one quiet engineer who rescues angry customers in ten minutes and gets forgotten when leadership roles open."
-6. **Pattern-Interrupt Twist (`IG9` Reel):** "Twelve likes on a LinkedIn post did more for this engineer's career than six years of silently closing tickets. Here's why."
+- "Buried under 'minor bug fixes'"
+- "'He already works on our 3rd floor.'"
+- "41 views changed his engineering career"
 
-## Thumbnail / cover text
+## 9. Quality & Anti-AI Audit (`repo-archive.md` Verification)
 
-- "Passed over… despite saving customers?"
-- "'We don't know what you do.'"
-- "12 likes changed his career"
-
-## Production notes
-
-- Same length and structure as V3 (Maya, analyst): 11 beats × 15s, 413 vs 416 words. Record against the timestamps; brisk conversational pace (~150 wpm). Pause briefly after the wound line (0:15) and the twist (2:00).
-- Audited against all 5 reference repos in `repo-archive.md`: `vyralcontent/content-skills` (3-layer hook, saves/sends focus, zero engagement bait), `ericosiu/ai-marketing-skills` (topic/conversion alignment), `sergebulaev/instagram-skills` (<125-char fold, IG1–IG9 hook archetypes, em-dash cap), `conorbronsdon/avoid-ai-writing` (plain verbs, concrete numbers, zero AI slop), and `joeseesun/qiaomu-anything-to-notebooklm` (research workflow catalogued in `Repo-catalogue.md` §3.4).
-- Daniel is an illustrative scenario, not a verified testimonial — keep this note in the description, out of the spoken hook.
-- No direct product link added, per user request — CTA stays as "link in bio / video description" only.
-- Companion to V3: `personal-branding-invisible-expert-2m45.md`. See `Repo-catalogue.md` §3.3–3.4.
+- **Runtime parity:** 11 beats × 15s = **2:45** (410 words at ~150 wpm = 164.0s + natural 1s pauses at `0:44` and `2:24`).
+- **Story diversity check (`ericosiu/content-eval` dedup rule):** Zero shared plot beats with Maya V3 (different inciting event, different concrete domain proof, new *"minor bug fixes"* motif, new internal+external cadence, new 41-view / third-floor discovery twist).
+- **Prose check (`conorbronsdon/avoid-ai-writing` + `ericosiu/voice-rules.md`):**
+  - `0` em-dashes in spoken script and caption
+  - `0` *"Not X, it's Y"* / *"wasn't just X, he was Y"* contrast clichés
+  - `0` rhetorical-question openers
+  - `0` staccato subjectless sentence fragments
+  - `0` engagement-bait phrases or hashtag walls
+- **Standing user constraints:** CTA stays strictly as *link in bio or video description* (no product link added); illustrative-scenario disclaimer included.

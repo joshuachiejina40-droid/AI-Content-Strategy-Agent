@@ -21,7 +21,7 @@ Video scripts for the StratAI content series. Every script follows
 | File | Runtime | Product |
 |---|---|---|
 | `personal-branding-invisible-expert-2m45.md` | 2:45 (11 beats, 416 words) | Personal Branding for the Invisible Expert (P-001) — Maya, analyst |
-| `engineer-customer-value-satisfaction-2m45.md` | 2:45 (11 beats, 413 words) | Personal Branding for the Invisible Expert (P-001) — Daniel, engineer · Customer Value and Satisfaction |
+| `engineer-customer-value-satisfaction-2m45.md` | 2:45 (11 beats, 410 words) + 5 Angles of Approach | Personal Branding for the Invisible Expert (P-001) — Daniel, engineer · Customer Value and Satisfaction (V5 rewrite via `repo-archive.md`) |
 
 ## Source transcripts
 
