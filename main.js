@@ -256,28 +256,27 @@ document.addEventListener('DOMContentLoaded', () => {
                         <p><em>Maya is an illustrative scenario, not a verified testimonial. Full production pack (caption, pinned comment, hook variants) in <code>scripts/personal-branding-invisible-expert-2m45.md</code>.</em></p>
                     </div>
                     <div class="view-header" style="margin-top:32px;">
-                        <h2>🎬 Minor Bug Fixes (The Engineer Customers Remember) — 2:45 (V5)</h2>
+                        <h2>🎬 The Slide With Every Name Except His — 2:45 (V6)</h2>
                         <button class="btn btn-primary" id="copy-script-btn-2">Copy Full Script</button>
                     </div>
-                    <p class="subtitle">Rewritten via repo-archive.md skills · 11 beats × 15s = 2:45 · 410 words · Daniel, engineer · Customer Value &amp; Satisfaction · 5 Angles of Approach</p>
+                    <p class="subtitle">Original plain-language story · 11 beats × 15s = 2:45 · 416 words (same word length as Maya) · Daniel, engineer · Customer Value &amp; Satisfaction</p>
                     <div class="script-beats" id="script-beats-2">
-                        <div class="script-beat glass"><span class="beat-time">[0:00–0:15] Declarative paradox hook</span><p>Daniel's code kept their three biggest customers from canceling last quarter, yet nobody on the executive floor knew his name. When leadership formed a new Customer Experience task force, another engineer got the seat at the table.</p></div>
-                        <div class="script-beat glass"><span class="beat-time">[0:15–0:30] Concrete Customer Value proof</span><p>Daniel read that email twice. A month earlier, he had joined a Friday support call with an exhausted hospital buyer, traced a broken onboarding screen to one bad timeout, and cut setup from four days to twenty minutes.</p></div>
-                        <div class="script-beat glass"><span class="beat-time">[0:30–0:45] Motif introduced ("minor bug fixes")</span><p>On Monday morning, the sales channel celebrated that hospital renewal with confetti emojis. Daniel's code change sat four links deep at the bottom of Friday's patch notes, grouped under three grey words: minor bug fixes.</p></div>
-                        <div class="script-beat glass"><span class="beat-time">[0:45–1:00] False rule broken</span><p>Daniel assumed happy customers were all the proof an engineer needed. Over coffee, his tech lead shared the uncomfortable truth: executives see retention on a dashboard, yet nobody connects a quiet fix to the customer who stayed.</p></div>
-                        <div class="script-beat glass"><span class="beat-time">[1:00–1:15] Creator routine rejected</span><p>That night, Daniel searched how engineers get noticed at work. Every creator pushed daily hot takes, framework wars, and personal-brand selfies. Daniel cared about customer satisfaction and reliable software. Performing for strangers online felt completely wrong.</p></div>
-                        <div class="script-beat glass"><span class="beat-time">[1:15–1:30] Product turning point</span><p>Then a former teammate sent him Personal Branding for the Invisible Expert. Instead of chasing viral reach, the guide showed quiet specialists how to turn everyday customer work into clear proof that decision-makers immediately recognize.</p></div>
-                        <div class="script-beat glass"><span class="beat-time">[1:30–1:45] 3-Line Customer Value framework</span><p>Using the playbook, Daniel stopped burying his work under minor bug fixes. After every customer-facing release, he wrote three plain lines covering where the user got stuck, what he engineered, and how satisfaction improved.</p></div>
-                        <div class="script-beat glass"><span class="beat-time">[1:45–2:00] Internal + external rhythm</span><p>He rewrote his LinkedIn headline around removing customer friction. Every Friday in Slack, he posted five plain sentences linking shipped fixes to saved renewals. Twice a month, he shared one short teardown on how engineering choices lift satisfaction.</p></div>
-                        <div class="script-beat glass"><span class="beat-time">[2:00–2:15] Setup into twist (41 views)</span><p>None of his posts went viral. His third article, about why frustrated users quit silently before filing a support ticket, got forty-one views. Two weeks later, the VP of Product shared a screenshot of it in a churn meeting.</p></div>
-                        <div class="script-beat glass"><span class="beat-time">[2:15–2:30] Third-floor twist lands</span><p>She told the room they needed an engineer who understood customer value that deeply. Daniel's tech lead unmuted and smiled: "Check the author line. Daniel already works on the third floor." That afternoon, she asked Daniel to co-lead retention engineering.</p></div>
-                        <div class="script-beat glass"><span class="beat-time">[2:30–2:45] Motif redeemed + CTA</span><p>Today, Daniel's customer wins sit on the executive roadmap instead of hiding under minor bug fixes. If your best engineering work goes unseen, get Personal Branding for the Invisible Expert through the link in bio or video description.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[0:00–0:15] The slide without his name</span><p>At the end-of-year meeting, the director showed a slide celebrating their highest customer satisfaction score in four years. Everyone clapped as names were thanked on screen. Daniel's name wasn't there, even though his engineering work made it happen.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[0:15–0:30] The quiet walk to the car</span><p>Afterward, a teammate leaned over and whispered, "Didn't you fix half the things customers complained about this year?" Daniel smiled and said he didn't mind. On the quiet walk to his car, he knew he did.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[0:30–0:45] The unseen customer work</span><p>All year, Daniel read the frustrated messages customers sent to support. Whenever people got stuck setting up an account or lost an hour on a confusing page, he quietly fixed it. Customers sent thank-you emails, never knowing his name.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[0:45–1:00] The simple truth</span><p>Daniel always believed that if you took care of customers, your career would take care of itself. What he finally saw was simple. People can love the value of your work and still have no idea it came from you.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[1:00–1:15] Why loud self-promotion felt wrong</span><p>A friend suggested building a personal brand. Daniel looked online, and every tip felt loud and exhausting, full of daily videos, trend chasing, and constant bragging. Daniel was a quiet engineer. Showing off felt worse than staying invisible.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[1:15–1:30] Product blends in naturally</span><p>One Sunday night, he found Personal Branding for the Invisible Expert. One simple line inside made him keep reading. Sharing what helps people isn't bragging. It just lets the right people see how you solve problems.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[1:30–1:45] A calm, simple way to share</span><p>The guide gave him a calm way to start without changing who he was. Instead of talking about code, Daniel wrote down what frustrated the customer, what he made simpler, and how much easier their day became.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[1:45–2:00] One helpful note every two weeks</span><p>Every two weeks, he turned one of those moments into a short, helpful note about making the product better for customers. He shared one with his team and another on LinkedIn, without posting daily or chasing attention.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[2:00–2:15] The Tuesday desk visit</span><p>At first, only a few coworkers noticed. Then one Tuesday, the head of product stopped by Daniel's desk with his latest post, where he explained a small fix that kept new customers from giving up early.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[2:15–2:30] Connecting work to the person</span><p>She told him a big client stayed because of that exact change, and until she read his note, she had no idea Daniel built it. That week, she asked him to lead their new customer value team.</p></div>
+                        <div class="script-beat glass"><span class="beat-time">[2:30–2:45] Full-circle ending + CTA</span><p>At the next company meeting, when the customer satisfaction slide went up, Daniel wasn't sitting forgotten in the back row. He was presenting it. If your work goes unseen, get Personal Branding for the Invisible Expert. Link in bio or video description.</p></div>
                     </div>
                     <div class="script-notes glass">
-                        <h3>How the product got him there + 5 Angles of Approach (<code>repo-archive.md</code>)</h3>
-                        <p><strong>Causal chain:</strong> Product → replaces "minor bug fixes" with a 3-line Customer Value note → LinkedIn headline + 5-sentence Friday Slack note + 2 teardowns/month → 41-view silent-churn post screenshotted by his own VP of Product → "Daniel already works on the third floor" → co-leads retention engineering.</p>
-                        <p><strong>5 Distinct Angles in Pack:</strong> (A) <em>Minor Bug Fixes</em> Investigator Twist · (B) <em>Contrarian Receipt</em>: Why high CSAT can stall an engineer's career · (C) <em>Diagnostic Observation</em>: Day-4 silent churn teardown · (D) <em>90-Day Field Test</em>: 12 Fridays of 3-line outcomes (Save-magnet) · (E) <em>Named-Persona Favour</em>: The engineer on Friday support calls (3–5× DM Sends).</p>
-                        <p><em>Daniel is an illustrative scenario, not a verified testimonial. Full 5-angle pack in <code>scripts/engineer-customer-value-satisfaction-2m45.md</code>.</em></p>
+                        <h3>How the product naturally got him there</h3>
+                        <p>Personal Branding for the Invisible Expert ("Sharing what helps people isn't bragging") → writes down what frustrated the customer, what he made simpler, and how their day improved → shares one short, helpful note every two weeks → head of product reads his post and connects Daniel to the fix that saved a big client → invited to lead the new customer value team → presents the customer satisfaction slide at the next company meeting.</p>
+                        <p><em>Daniel is an illustrative scenario, not a verified testimonial. Full production pack in <code>scripts/engineer-customer-value-satisfaction-2m45.md</code>.</em></p>
                     </div>
                 `;
                 break;
@@ -302,7 +301,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 });
             };
             bindCopy('copy-script-btn', 'script-beats', 'Script: The Invisible Expert — 2:45 (Personal Branding for the Invisible Expert)');
-            bindCopy('copy-script-btn-2', 'script-beats-2', 'Script: Minor Bug Fixes (The Engineer Customers Remember) — 2:45 (Personal Branding for the Invisible Expert)');
+            bindCopy('copy-script-btn-2', 'script-beats-2', 'Script: The Slide With Every Name Except His — 2:45 (Personal Branding for the Invisible Expert)');
         }
     }
 
@@ -436,23 +435,23 @@ H2: 2. Bulk Buying Strategies
 CONCLUSION: Call to action for newsletter signups.`;
         }
 
-        if (lowerInput.includes('daniel') || lowerInput.includes('engineer') || lowerInput.includes('customer value') || lowerInput.includes('customer satisfaction') || lowerInput.includes('minor bug fixes')) {
-            return `${personaPrefix}Video Script — Minor Bug Fixes: The Engineer Customers Remember (V5, 2:45, 11 beats × 15s, 410 words):
-Product: Personal Branding for the Invisible Expert — for engineers focused on Customer Value & Satisfaction. CTA: link in bio / video description.
+        if (lowerInput.includes('daniel') || lowerInput.includes('engineer') || lowerInput.includes('customer value') || lowerInput.includes('customer satisfaction') || lowerInput.includes('slide')) {
+            return `${personaPrefix}Video Script — The Slide With Every Name Except His (2:45, 11 beats × 15s, 416 words — exact same word length as Maya's script):
+Product: Personal Branding for the Invisible Expert — for engineers focused on Customer Value & Satisfaction. CTA: link in bio or video description.
 
-[0:00] Daniel's code kept their three biggest customers from canceling last quarter, yet nobody on the executive floor knew his name. Another engineer got the Customer Experience task force seat.
-[0:15] He had joined a Friday support call with a hospital buyer, traced a broken onboarding screen to one bad timeout, and cut setup from four days to twenty minutes.
-[0:30] Sales celebrated the renewal with confetti. Daniel's code change sat at the bottom of Friday's patch notes under three grey words: minor bug fixes.
-[0:45] Tech lead's truth: executives see retention on a dashboard, yet nobody connects a quiet fix to the customer who stayed.
-[1:00] He rejected creator culture (daily hot takes, framework wars, personal-brand selfies).
-[1:15] A former teammate sent him Personal Branding for the Invisible Expert: turn everyday customer work into clear proof decision-makers recognize.
-[1:30] 3-Line Customer Value Note per release: where the user got stuck, what he changed in the code, and how satisfaction improved.
-[1:45] Rewrote LinkedIn headline + 5-sentence Friday Slack note + two short customer-friction teardowns a month.
-[2:00] His third article (silent churn before tickets) got 41 views. Two weeks later, the VP of Product shared a screenshot of it in a churn meeting.
-[2:15] "Check the author line. Daniel already works on the third floor." That afternoon, she asked Daniel to co-lead retention engineering.
-[2:30] Today his customer wins sit on the executive roadmap instead of hiding under minor bug fixes. Link in bio or video description.
+[0:00] At the end-of-year meeting, the director showed a slide celebrating their highest customer satisfaction score in four years. Everyone clapped as names were thanked on screen. Daniel's name wasn't there, even though his engineering work made it happen.
+[0:15] Afterward, a teammate whispered, "Didn't you fix half the things customers complained about this year?" Daniel smiled and said he didn't mind. On the quiet walk to his car, he knew he did.
+[0:30] All year, Daniel read frustrated customer messages and quietly fixed confusing pages and setup headaches. Customers sent thank-you emails, never knowing his name.
+[0:45] People can love the value of your work and still have no idea it came from you.
+[1:00] Online advice felt loud and fake — daily videos, trend chasing, and constant bragging.
+[1:15] One Sunday night, he found Personal Branding for the Invisible Expert: sharing what helps people isn't bragging. It just lets the right people see how you solve problems.
+[1:30] After big fixes, he wrote down what frustrated the customer, what he made simpler, and how much easier their day became.
+[1:45] Every two weeks, he shared one short, helpful note with his team and on LinkedIn, without posting daily.
+[2:00] One Tuesday, the head of product stopped by his desk holding his latest post about a small fix that kept new customers from giving up early.
+[2:15] A big client stayed because of that exact change, and his note showed Daniel built it. That week, she asked him to lead their new customer value team.
+[2:30] At the next company meeting, Daniel wasn't forgotten in the back row — he was presenting the customer satisfaction slide. Link in bio or video description.
 
-5 Angles of Approach included in scripts/engineer-customer-value-satisfaction-2m45.md: (A) Minor Bug Fixes Twist, (B) Contrarian High-CSAT Trap, (C) Day-4 Silent Churn Teardown, (D) 90-Day 12-Friday Field Test, (E) Friday Support-Call Tribute (3–5x DM Sends). Daniel is an illustrative scenario, not a verified testimonial.`;
+Full pack is in scripts/engineer-customer-value-satisfaction-2m45.md and the Video Scripts view. Daniel is an illustrative scenario, not a verified testimonial.`;
         }
 
         if (lowerInput.includes('script') || lowerInput.includes('invisible expert') || lowerInput.includes('personal branding') || lowerInput.includes('maya') || lowerInput.includes('video')) {
